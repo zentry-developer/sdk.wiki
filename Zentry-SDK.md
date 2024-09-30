@@ -14,7 +14,7 @@ The **who** is defined by the properties _Subjects_, _Contacts_, and _Relationsh
 > **_Relationships:_**  
 > Defines the relationships between the contacts.
 
-The **what** is defined by the properties _DocumentOrderDefinitionId_, _MergeFields_, and _DataFields_.
+The **what** is defined by the properties _DocumentOrderDefinitionId_, _MergeFields_, and _DataFields_. The what is obtained from the `DocumentOrderDefinitionsFacade` which return a list of definitions created by the customer.
 
 > **_DocumentOrderDefinitionId:_**  
 > The definition ID for the order. A list of available definitions can be obtained from the `DocumentOrderDefinitionsFacade`.
