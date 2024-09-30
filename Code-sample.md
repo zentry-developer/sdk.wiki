@@ -1,4 +1,4 @@
-` var definitions = await _definitionsFacade.ListDocumentOrderDefinitions();
+var definitions = await _definitionsFacade.ListDocumentOrderDefinitions();
  var definition = definitions.First(d => d.Name == "Skolekontrakt");
 
  var childId = RandomId();
@@ -56,4 +56,4 @@
      {
          Relationships = relations
      }
- })`
+ })
