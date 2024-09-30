@@ -1,5 +1,5 @@
 ## ContactRef
-** Summary **
+
 Can be used if a contact with the same id already exists in the system or elsewhere in the document order request.
 
 **Properties:**
@@ -38,7 +38,7 @@ Full name
 
 
 ## ContactRelation
-** Summary **
+
 Describes the relation between two contacts.
             Should be read like this: The Contact is related to contact as type. Ex John is related to Bill as Father. Which means that John is the father of Bill.
 
@@ -56,7 +56,7 @@ The type/types which describes the relationship.
             Available types: legal-guardian
 
 ## DocumentOrder
-** Summary **
+
 A document order is the result of a document order request.
             The clas is responsible for providing a status and the final document and data for the document order.
 
@@ -81,7 +81,7 @@ Pending = 1, Declined = 2, Completed = 3
 The original document order definition Id
 
 ## DocumentOrderDefinition
-** Summary **
+
 The definition for a document order.
 
 **Properties:**
@@ -109,7 +109,7 @@ I a list of fields which is merged into the document. The list of fields are req
 The data fields which will be returned once the document order is completed.
 
 ## DocumentOrderRequest
-** Summary **
+
 A document order specifies who should sign the document and what they should sign.
 
 **Properties:**
@@ -153,7 +153,7 @@ Content type of the file
 Url to download the file
 
 ## Document
-** Summary **
+
 The actual pdf document. Inherits from File
 
 **Properties:**
@@ -178,7 +178,7 @@ If set to true the name of the group will be updated
 
 
 ## Interfaces.IContact
-** Summary **
+
 Represents a contact
 
 **Properties:**
@@ -200,7 +200,7 @@ Represents a contact
 - **Value**  
 
 ## Subject
-** Summary **
+
 A subject represents a party in a contract. Ex. an employment contract would consists of two subjects: the employee
                 and the company employing the employee
 
@@ -218,7 +218,7 @@ The data fields required from the type definition.
                 omitted and the Id will be used as a reference to the existing subject or contact.
 
 ## SubjectDefinition
-** Summary **
+
 A subject represents a party in a contract. Ex. an employment contract would consists of two subjects: the employee and the company employing the employee
 
 **Properties:**
