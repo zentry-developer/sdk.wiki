@@ -1,3 +1,5 @@
+In this sample, we are creating a document order for an order definition that requires a student to sign the document. Since the student is not of legal age to sign, we include the legal guardians of the student.
+
 <pre><code>
  var definitions = await _definitionsFacade.ListDocumentOrderDefinitions();
  var definition = definitions.First(d => d.Name == "Skolekontrakt");
