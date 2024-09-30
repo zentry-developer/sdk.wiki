@@ -28,12 +28,3 @@ The **what** is defined by the properties _DocumentOrderDefinitionId_, _MergeFie
 > _DataFields:_
 > The data fields which will be returned once the document order is completed
 > The fields are defined on the document order definition.
-
-
-[Code sample](/Code Sample)
-
-
-
-
-
-
