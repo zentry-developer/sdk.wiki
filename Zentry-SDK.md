@@ -1,30 +1,28 @@
-
-### The purpose of the SDK is to allow it's clients to initiate a signing flow of a document.
+### The purpose of the SDK is to allow its clients to initiate a signing flow of a document.
 
 A document order specifies **who** should sign the document and **what** they should sign.
 
-The **who** is defined by the properties _Subjects_, _Contacts_ and _Relationsships_.
+The **who** is defined by the properties _Subjects_, _Contacts_, and _Relationships_.
 
-> _Subjects:_
-> The subjects/parties the document is in regards to. Ex a company and a employee. A school and a student etc.
-> If only one subject is added the system will automatically add the customer/school as the other subject
+> **_Subjects:_**  
+> The subjects/parties the document is in regard to, e.g., a company and an employee, a school and a student, etc.  
+> If only one subject is added, the system will automatically add the customer/school as the other subject.
 
-> _Contacts:_
-> Signers, recipients or subjects
+> **_Contacts:_**  
+> Signers, recipients, or subjects.
 
-> _Relationsships:_
-> Between the contacts
+> **_Relationships:_**  
+> Defines the relationships between the contacts.
 
+The **what** is defined by the properties _DocumentOrderDefinitionId_, _MergeFields_, and _DataFields_.
 
-The **what** is defined by the properties _DocumentOrderDefinitionId_, _MergeFields_ and _DataFields_.
+> **_DocumentOrderDefinitionId:_**  
+> The definition ID for the order. A list of available definitions can be obtained from the `DocumentOrderDefinitionsFacade`.
 
-> _DocumentOrderDefinitionId:_
-> The definition id for the order. A list of available definitions can be obtained from the DocumentOrderDefinitionsFacade
+> **_MergeFields:_**  
+> A list of fields that are merged into the document.  
+> The fields are defined in the document order definition.
 
-> _MergeFields:_
-> A list of fields which is merged into the document.
-> The fields are defined on the document order definition.
-
-> _DataFields:_
-> The data fields which will be returned once the document order is completed
-> The fields are defined on the document order definition.
+> **_DataFields:_**  
+> The data fields that will be returned once the document order is completed.  
+> The fields are defined in the document order definition.
