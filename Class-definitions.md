@@ -1,356 +1,283 @@
-# Zntry.PublicApi.Dto
+## Class: Zntry.PublicApi.Dto.ContactRef
 
-## Class: ContactRef
-### Summary
-*(No summary provided)*
-
-### Constructors
-#### ContactRef(System.String)
-*(No summary provided)*
+#### Zntry.PublicApi.Dto.ContactRef.#ctor(System.String)
 - **Parameters:**
-  - `id`: *(No description provided)*
+  - `id`: 
 
-### Properties
-- **Id**  
-  *(No summary provided)*
+- **Zntry.PublicApi.Dto.ContactRef.Id**  
 
-- **SignerRoles**  
-  If the contact should sign the document, the required role from the definition should be added.  
-  Example: Student (the contact must sign as a student; if underaged, the legal guardians will sign on the student's behalf).
-
-- **DocumentRoles**  
-  Recipient (the contact will receive the document; only applies when required).
-
----
-
-## Class: Contact
+- **Zntry.PublicApi.Dto.ContactRef.SignerRoles**  
 ### Summary
-*(No summary provided)*
+If the contact should sign the document, the required role from the definition should be added.
+            student (contact must sign as a student, if under aged the legal guardians will sign on the students behalf)
 
-### Constructors
-#### Contact(System.String, System.String)
-*(No summary provided)*
+
+- **Zntry.PublicApi.Dto.ContactRef.DocumentRoles**  
+### Summary
+recipient (contact will receive the document(, only applies )
+
+
+## Class: Zntry.PublicApi.Dto.Contact
+
+#### Zntry.PublicApi.Dto.Contact.#ctor(System.String,System.String)
 - **Parameters:**
-  - `id`: *(No description provided)*
-  - `name`: *(No description provided)*
+  - `id`: 
+  - `name`: 
 
-### Properties
-- **Group**  
-  *(No summary provided)*
+- **Zntry.PublicApi.Dto.Contact.Group**  
 
-- **Update**  
-  *(No summary provided)*
+- **Zntry.PublicApi.Dto.Contact.Update**  
 
-- **NationalId**  
-  *(No summary provided)*
+- **Zntry.PublicApi.Dto.Contact.NationalId**  
 
-- **DateOfBirth**  
-  *(No summary provided)*
+- **Zntry.PublicApi.Dto.Contact.DateOfBirth**  
 
-- **Email**  
-  *(No summary provided)*
+- **Zntry.PublicApi.Dto.Contact.Email**  
 
-- **Name**  
-  *(No summary provided)*
+- **Zntry.PublicApi.Dto.Contact.Name**  
 
-### Methods
-#### ComputeHash
-*(No summary provided)*  
-**Returns:** *(No description provided)*
+#### Zntry.PublicApi.Dto.Contact.ComputeHash
 
-#### IsEqualTo(Zntry.PublicApi.Dto.Contact)
-*(No summary provided)*
+#### Zntry.PublicApi.Dto.Contact.IsEqualTo(Zntry.PublicApi.Dto.Contact)
 - **Parameters:**
-  - `contact`: *(No description provided)*  
-**Returns:** *(No description provided)*
+  - `contact`: 
 
----
+## Class: Zntry.PublicApi.Dto.ContactRelation
 
-## Class: ContactRelation
-### Summary
-Describes the relation between two contacts.  
-Should be read like this: The Contact is related to contact as type.  
-Example: John is related to Bill as Father, which means that John is the father of Bill.
-
-### Constructors
-#### ContactRelation(System.String, System.String, System.Collections.Generic.IList{System.String})
-*(No summary provided)*
+#### Zntry.PublicApi.Dto.ContactRelation.#ctor(System.String,System.String,System.Collections.Generic.IList{System.String})
 - **Parameters:**
-  - `contactId`: *(No description provided)*
-  - `isRelatedToContactId`: *(No description provided)*
-  - `asType`: *(No description provided)*
+  - `contactId`: 
+  - `isRelatedToContactId`: 
+  - `asType`: 
 
-### Properties
-- **ContactId**  
-  The contact for which the relationship is seen from.
-
-- **IsRelatedToContactId**  
-  The contact which the "ContactId" is related to.
-
-- **AsType**  
-  The type/types which describe the relationship.  
-  Available types: legal-guardian
-
----
-
-## Class: DocumentOrder
+- **Zntry.PublicApi.Dto.ContactRelation.ContactId**  
 ### Summary
-The entity created based on a document order request. The entity provides a status, the final document, and data for the document.
+The contact for which the relationship is seen from.
 
-### Properties
-- **Id**  
-  *(No summary provided)*
 
-- **Created**  
-  *(No summary provided)*
-
-- **Document**  
-  Will be null until the status is Completed.
-
-- **Data**  
-  Will be null until the status is Completed.
-
-- **Status**  
-  Pending = 1, Declined = 2, Completed = 3.
-
-- **DocumentOrderDefinitionId**  
-  The original document order definition.
-
----
-
-## Class: DocumentOrderDefinition
+- **Zntry.PublicApi.Dto.ContactRelation.IsRelatedToContactId**  
 ### Summary
-The definition for a document order.
+The contact which the "ContactId" is related to.
 
-### Constructors
-#### DocumentOrderDefinition(System.Guid, System.String, System.Collections.Generic.IList{System.String}, System.Collections.Generic.IList{System.String}, System.Collections.Generic.IList{Zntry.PublicApi.Dto.SubjectDefinition}, System.Collections.Generic.IList{System.String}, System.Collections.Generic.IList{Zntry.PublicApi.Dto.DataFieldDefinition})
-*(No summary provided)*
+
+- **Zntry.PublicApi.Dto.ContactRelation.AsType**  
+### Summary
+The type/types which describes the relationship.
+            Available types: legal-guardian
+
+
+## Class: Zntry.PublicApi.Dto.DocumentOrder
+
+- **Zntry.PublicApi.Dto.DocumentOrder.Id**  
+
+- **Zntry.PublicApi.Dto.DocumentOrder.Created**  
+
+- **Zntry.PublicApi.Dto.DocumentOrder.Document**  
+### Summary
+Will be null until the status is Completed
+
+
+- **Zntry.PublicApi.Dto.DocumentOrder.Data**  
+### Summary
+Will be null until the status is Completed
+
+
+- **Zntry.PublicApi.Dto.DocumentOrder.Status**  
+### Summary
+Pending = 1, Declined = 2, Completed = 3
+
+
+- **Zntry.PublicApi.Dto.DocumentOrder.DocumentOrderDefinitionId**  
+### Summary
+The original document order definition
+
+
+## Class: Zntry.PublicApi.Dto.DocumentOrderDefinition
+
+#### Zntry.PublicApi.Dto.DocumentOrderDefinition.#ctor(System.Guid,System.String,System.Collections.Generic.IList{System.String},System.Collections.Generic.IList{System.String},System.Collections.Generic.IList{Zntry.PublicApi.Dto.SubjectDefinition},System.Collections.Generic.IList{System.String},System.Collections.Generic.IList{Zntry.PublicApi.Dto.DataFieldDefinition})
 - **Parameters:**
-  - `id`: *(No description provided)*
-  - `name`: *(No description provided)*
-  - `signerRoles`: *(No description provided)*
-  - `documentRoles`: *(No description provided)*
-  - `subjects`: *(No description provided)*
-  - `mergeFields`: *(No description provided)*
-  - `dataFields`: *(No description provided)*
+  - `id`: 
+  - `name`: 
+  - `signerRoles`: 
+  - `documentRoles`: 
+  - `subjects`: 
+  - `mergeFields`: 
+  - `dataFields`: 
 
-### Properties
-- **Id**  
-  *(No summary provided)*
+- **Zntry.PublicApi.Dto.DocumentOrderDefinition.Id**  
 
-- **Name**  
-  *(No summary provided)*
+- **Zntry.PublicApi.Dto.DocumentOrderDefinition.Name**  
 
-- **SignerRoles**  
-  The roles required to sign the documents.
-
-- **DocumentRoles**  
-  *(No summary provided)*
-
-- **Subjects**  
-  The type of subjects/parties the document is in regards to.  
-  Example: A company and an employee, a school and a student, etc.
-
-- **MergeFields**  
-  A list of fields which are merged into the document. The list of fields is required when creating a document order.
-
-- **DataFields**  
-  The data fields which will be returned once the document order is completed.
-
----
-
-## Class: DocumentOrderRequest
+- **Zntry.PublicApi.Dto.DocumentOrderDefinition.SignerRoles**  
 ### Summary
-*(No summary provided)*
+The roles required to sign the documents
 
-### Constructors
-#### DocumentOrderRequest(System.Guid, System.Collections.Generic.IList{Zntry.PublicApi.Dto.Subject}, System.Collections.Generic.IList{Zntry.PublicApi.Dto.ContactRef}, System.Collections.Generic.IList{Zntry.PublicApi.Dto.KeyValueField})
-*(No summary provided)*
+
+- **Zntry.PublicApi.Dto.DocumentOrderDefinition.DocumentRoles**  
+
+- **Zntry.PublicApi.Dto.DocumentOrderDefinition.Subjects**  
+### Summary
+The type of subjects/parties the document is in regards to. Ex a company and a employee. A school and a student
+                etv.
+
+
+- **Zntry.PublicApi.Dto.DocumentOrderDefinition.MergeFields**  
+### Summary
+I a list of fields which is merged into the document. The list of fields are required when creating a document
+                order.
+
+
+- **Zntry.PublicApi.Dto.DocumentOrderDefinition.DataFields**  
+### Summary
+The data fields which will be returned once the document order is completed.
+
+
+## Class: Zntry.PublicApi.Dto.DocumentOrderRequest
+
+#### Zntry.PublicApi.Dto.DocumentOrderRequest.#ctor(System.Guid,System.Collections.Generic.IList{Zntry.PublicApi.Dto.Subject},System.Collections.Generic.IList{Zntry.PublicApi.Dto.ContactRef},System.Collections.Generic.IList{Zntry.PublicApi.Dto.KeyValueField})
 - **Parameters:**
-  - `documentOrderDefinitionId`: The definition id for the order.
-  - `subjects`: The subjects/parties the document is in regards to.  
-    Example: A company and an employee, a school and a student, etc.
-  - `contacts`: The contacts which are either signers, recipients, or subjects.
-  - `mergeFields`: A list of fields which are merged into the document.
+  - `documentOrderDefinitionId`: The definition id for the order
+  - `subjects`: The subjects/parties the document is in regards to. Ex a company and a employee. A school and a student etv.
+  - `contacts`: The contacts which is either signers, recipients or subjects
+  - `mergeFields`: A list of fields which is merged into the document.
 
-### Properties
-- **DocumentOrderDefinitionId**  
-  The definition id for the order.
-
-- **BundleRefId**  
-  Used for bundling multiple documents to be signed within the same signing flow.
-
-- **Subjects**  
-  The subjects/parties the document is in regards to.  
-  If only one subject is added, the system will automatically add the customer/school as the other subject.
-
-- **Contacts**  
-  The contacts which are either signers, recipients, or subjects.
-
-- **Relationships**  
-  Describes the relationship between the contacts.
-
-- **MergeFields**  
-  A list of fields which are merged into the document.  
-  The fields are defined on the document order definition.
-
-- **DataFields**  
-  The data fields which will be returned once the document order is completed.  
-  The fields are defined on the document order definition.
-
----
-
-## Class: File
+- **Zntry.PublicApi.Dto.DocumentOrderRequest.DocumentOrderDefinitionId**  
 ### Summary
-*(No summary provided)*
+The definition id for the order
 
-### Constructors
-#### File(System.String, System.String, System.String)
-*(No summary provided)*
+
+- **Zntry.PublicApi.Dto.DocumentOrderRequest.BundleRefId**  
+### Summary
+Used for bundling multiple documents to be signed within the same signing flow.
+
+
+- **Zntry.PublicApi.Dto.DocumentOrderRequest.Subjects**  
+### Summary
+The subjects/parties the document is in regards to. Ex a company and a employee. A school and a student etc.
+            If only one subject is added the system will automatically add the customer/school as the other subject
+
+
+- **Zntry.PublicApi.Dto.DocumentOrderRequest.Contacts**  
+### Summary
+The contacts which is either signers, recipients or subjects
+
+
+- **Zntry.PublicApi.Dto.DocumentOrderRequest.Relationships**  
+### Summary
+Describes the relationship between the contacts
+
+
+- **Zntry.PublicApi.Dto.DocumentOrderRequest.MergeFields**  
+### Summary
+A list of fields which is merged into the document.
+            The fields are defined on the document order definition.
+
+
+- **Zntry.PublicApi.Dto.DocumentOrderRequest.DataFields**  
+### Summary
+The data fields which will be returned once the document order is completed
+            The fields are defined on the document order definition.
+
+
+## Class: Zntry.PublicApi.Dto.File
+
+#### Zntry.PublicApi.Dto.File.#ctor(System.String,System.String,System.String)
 - **Parameters:**
-  - `name`: *(No description provided)*
-  - `contentType`: *(No description provided)*
-  - `url`: *(No description provided)*
+  - `name`: 
+  - `contentType`: 
+  - `url`: 
 
-### Properties
-- **Name**  
-  *(No summary provided)*
+- **Zntry.PublicApi.Dto.File.Name**  
 
-- **ContentType**  
-  *(No summary provided)*
+- **Zntry.PublicApi.Dto.File.ContentType**  
 
-- **Url**  
-  *(No summary provided)*
+- **Zntry.PublicApi.Dto.File.Url**  
 
----
+## Class: Zntry.PublicApi.Dto.Document
 
-## Class: Document
-### Summary
-*(No summary provided)*
+- **Zntry.PublicApi.Dto.Document.Assets**  
 
-### Properties
-- **Assets**  
-  *(No summary provided)*
-
----
-
-## Class: Group
-### Summary
-*(No summary provided)*
-
-### Constructors
-#### Group(System.String)
-*(No summary provided)*
+#### Zntry.PublicApi.Dto.Document.#ctor(System.String,System.String,System.String)
 - **Parameters:**
-  - `id`: *(No description provided)*
+  - `name`: 
+  - `contentType`: 
+  - `url`: 
 
-### Properties
-- **Id**  
-  *(No summary provided)*
+## Class: Zntry.PublicApi.Dto.Group
 
-- **Name**  
-  *(No summary provided)*
-
-- **Update**  
-  *(No summary provided)*
-
-### Methods
-#### ComputeHash
-*(No summary provided)*  
-**Returns:** *(No description provided)*
-
-#### IsEqualTo(Zntry.PublicApi.Dto.Group)
-*(No summary provided)*
+#### Zntry.PublicApi.Dto.Group.#ctor(System.String)
 - **Parameters:**
-  - `group`: *(No description provided)*  
-**Returns:** *(No description provided)*
+  - `id`: 
 
----
+- **Zntry.PublicApi.Dto.Group.Id**  
 
-## Interface: IContact
-### Summary
-Represents a contact.
+- **Zntry.PublicApi.Dto.Group.Name**  
 
-### Properties
-- **Name**  
-  *(No summary provided)*
+- **Zntry.PublicApi.Dto.Group.Update**  
 
-- **NationalId**  
-  *(No summary provided)*
+#### Zntry.PublicApi.Dto.Group.ComputeHash
 
-- **DateOfBirth**  
-  *(No summary provided)*
-
-- **Email**  
-  *(No summary provided)*
-
----
-
-## Class: KeyValueField
-### Summary
-*(No summary provided)*
-
-### Constructors
-#### KeyValueField(System.String, System.String)
-*(No summary provided)*
+#### Zntry.PublicApi.Dto.Group.IsEqualTo(Zntry.PublicApi.Dto.Group)
 - **Parameters:**
-  - `key`: *(No description provided)*
-  - `value`: *(No description provided)*
+  - `group`: 
 
-### Properties
-- **Key**  
-  *(No summary provided)*
+## Class: Zntry.PublicApi.Dto.Interfaces.IContact
 
-- **Value**  
-  *(No summary provided)*
+- **Zntry.PublicApi.Dto.Interfaces.IContact.Name**  
 
----
+- **Zntry.PublicApi.Dto.Interfaces.IContact.NationalId**  
 
-## Class: Subject
-### Summary
-A subject represents a party in a contract.  
-Example: An employment contract would consist of two subjects: the employee and the company employing the employee.
+- **Zntry.PublicApi.Dto.Interfaces.IContact.DateOfBirth**  
 
-### Constructors
-#### Subject(System.String, System.String)
-*(No summary provided)*
+- **Zntry.PublicApi.Dto.Interfaces.IContact.Email**  
+
+## Class: Zntry.PublicApi.Dto.KeyValueField
+
+#### Zntry.PublicApi.Dto.KeyValueField.#ctor(System.String,System.String)
 - **Parameters:**
-  - `type`: *(No description provided)*
-  - `id`: *(No description provided)*
+  - `key`: 
+  - `value`: 
 
-### Properties
-- **Type**  
-  Available types: contact.
+- **Zntry.PublicApi.Dto.KeyValueField.Key**  
 
-- **Id**  
-  *(No summary provided)*
+- **Zntry.PublicApi.Dto.KeyValueField.Value**  
 
-- **Data**  
-  The data fields required from the type definition.  
-  If the subject has been created previously or is part of the contacts on the document order, the data fields can be omitted, and the Id will be used as a reference to the existing subject or contact.
+## Class: Zntry.PublicApi.Dto.Subject
 
----
-
-## Class: SubjectDefinition
-### Summary
-A subject represents a party in a contract.  
-Example: An employment contract would consist of two subjects: the employee and the company employing the employee.
-
-### Constructors
-#### SubjectDefinition(System.String)
-*(No summary provided)*
+#### Zntry.PublicApi.Dto.Subject.#ctor(System.String,System.String)
 - **Parameters:**
-  - `type`: *(No description provided)*
+  - `type`: 
+  - `id`: 
 
-### Properties
-- **Type**  
-  Available types: contact.
+- **Zntry.PublicApi.Dto.Subject.Type**  
+### Summary
+Available types: contact
 
-- **DataFields**  
-  *(No summary provided)*
 
-- **Required**  
-  *(No summary provided)*
+- **Zntry.PublicApi.Dto.Subject.Id**  
 
-- **Optional**  
-  *(No summary provided)*
+- **Zntry.PublicApi.Dto.Subject.Data**  
+### Summary
+The data fields required from the type definition.
+                If the subject has been created previously or is part of the contacts on the document order the data fields can be
+                omitted and the Id will be used as a reference to the existing subject or contact.
+
+
+## Class: Zntry.PublicApi.Dto.SubjectDefinition
+
+#### Zntry.PublicApi.Dto.SubjectDefinition.#ctor(System.String,System.Object)
+- **Parameters:**
+  - `type`: 
+  - `data`: 
+
+- **Zntry.PublicApi.Dto.SubjectDefinition.Type**  
+### Summary
+Available types: contact
+
+
+- **Zntry.PublicApi.Dto.SubjectDefinition.Data**  
+### Summary
+The data fields required from the type definition.
+            If the subject has been created previously or is part of the contacts in the document order the data field can be omitted.
+
+
