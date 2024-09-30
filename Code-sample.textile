@@ -6,6 +6,7 @@
  var parent1Id = RandomId();
  var parent2Id = RandomId();
  
+ //Groups are optional. A group is used as a visual aid for the users of Zentry to group contacts.
  var group = new Group(RandomId())
  {
      Name = RandomName()
