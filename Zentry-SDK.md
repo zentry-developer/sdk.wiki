@@ -1,7 +1,5 @@
 
-The purpose of the SDK is to allow it's clients to initiate a signing flow of a document.
-
-A signing flow is initiated by creating an document order which is defined by an document order definition.
+### The purpose of the SDK is to allow it's clients to initiate a signing flow of a document.
 
 A document order specifies **who** should sign the document and **what** they should sign.
 
