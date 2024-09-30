@@ -10,10 +10,10 @@ The **who** is defined by the properties _Subjects_, _Contacts_ and _Relationssh
 > If only one subject is added the system will automatically add the customer/school as the other subject
 
 > _Contacts:_
-> The contacts which is either signers, recipients or subjects
+> Signers, recipients or subjects
 
 > _Relationsships:_
-> Describes the relationship between the contacts
+> Between the contacts
 
 
 The **what** is defined by the properties _DocumentOrderDefinitionId_, _MergeFields_ and _DataFields_.
