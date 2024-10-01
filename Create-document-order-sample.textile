@@ -51,7 +51,7 @@ var subjects = new List<Subject> { new("contact", childId) };
 // Create merge fields to include dynamic content in the document.
 var mergeFields = new List<KeyValueField>
 {
-    new KeyValueField("elevnavn", "Jens Jensen"), // Student's first name.
+    new KeyValueField("elevnavn", "Jens"), // Student's first name.
     new KeyValueField("elevefternavn", "Jensen"), // Student's last name.
     new KeyValueField("elevadresse", "Paradisæblevej 8, 8000 Aarhus"), // Student's address.
     new KeyValueField("elevnummer", "8888"), // Student's number.
